@@ -14,29 +14,107 @@
 
   <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
-
     <header>
-      <p><img src="assets/logo.gif" alt="Brand Salon"></p>
+      <h1><img src="assets/logo.gif" width="330" height="97" alt="Brand Salon"></h1>
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li class="nav-img"><img src="assets/scissors-closed.png" alt=""></li>
+          <li class="nav-img"><img src="assets/scissors-closed.png" width="146" height="49" alt=""></li>
           <li><a href="services.html">Services</a></li>
-          <li class="nav-img"><img src="assets/scissors-closed.png" alt=""></li>
+          <li class="nav-img"><img src="assets/scissors-closed.png" width="146" height="49" alt=""></li>
           <li><a href="#" class="active">Contact</a></li>
         </ul>
       </nav>
     </header>
-
     <main id="main-content">
-      <h1>Contact Us</h1>
+      <h2>Contact Us</h2>
       <p>Your next style begins with a conversation about what makes you feel confident. At Brand Salon, we welcome your questions and take time to understand your personal goals. Connect with us to explore how our stylists can help you express your identity through your hair.</p>
       <h2>Request an Appointment</h2>
       <p>Complete the form below to request an appointment and tell us about your styling goals. Feel free to share your service preferences or any questions you have about your visit.</p>
+      <p>Fields with a * are required.</p>
+
+      <form action="assets/unit-3-form-handler.html" method="get">
+
+        <fieldset>
+          <legend>Contact Info</legend>
+          <div>
+            <label for="first-name">*First name:</label>
+            <input type="text" id="first-name" name="first-name" required>
+          </div>
+          <div>
+            <label for="last-name">*Last name:</label>
+            <input type="text" id="last-name" name="last-name" required>
+          </div>
+          <div>
+             <label for="phone">Phone:</label>
+              <input id="phone" name="phone" type="tel" placeholder="555-555-5555">
+              <span class="field-hint">Please include area code</span>
+          </div>
+          <div>
+            <label for="email">*Email:</label>
+            <input type="email" id="email" name="email" placeholder="email@address.com" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Requested Service</legend>
+          <fieldset>
+            <legend>*Are you a new or an existing client?</legend>
+            <div>
+              <input type="radio" id="new" name="new-existing-client" value="new-client" required>
+              <label for="new">New</label>
+            </div>
+            <div>
+              <input type="radio" id="existing" name="new-existing-client" value="existing-client" required>
+              <label for="existing">Existing</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>What type of service are you interested in?</legend>
+            <input type="checkbox" id="consultation-services" name="requested-services" value="consultation-services">
+            <label for="consultation-services">Consultation</label>
+            <input type="checkbox" id="haircut-services" name="requested-services" value="haircut-services">
+            <label for="haircut-services">Haircut</label>
+            <input type="checkbox" id="coloring-services" name="requested-services" value="coloring-services">
+            <label for="coloring-services">Professional Coloring</label>
+            <input type="checkbox" id="shampoo-services" name="requested-services" value="shampoo-services">
+            <label for="shampoo-services">Shampoo and styling</label>
+          </fieldset>
+          <fieldset>
+            <legend>Appointment Preferences</legend>
+            <label for="date">*Desired Appointment Date:</label>
+            <input type="date" id="date" name="appointment-date" required>
+            <div>
+              <label for="time">*What time would you like:</label>
+              <select name="time" id="time" required>
+                <option value="">Select a time:</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+              </select>
+            </div>
+          </fieldset>
+          <div>
+            <label for="comments">Feel free to ask us any questions or tell us anything specific that you may need:</label>
+            <textarea name="comments" id="comments"></textarea>
+          </div>
+        </fieldset>
+        <input type="submit" value="Book Now!">
+
+
+
+
+      </form>
+
 
     </main>
     <footer>
-      <p><small>All content &copy; 2026 Brand Salon</small></p>
+      <p><small>&copy; 2026 Brand Salon. All rights reserved.</small></p>
     </footer>
   </body>
 

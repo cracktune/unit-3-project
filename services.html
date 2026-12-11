@@ -14,32 +14,87 @@
 
   <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
-
     <header>
-      <p><img src="assets/logo.gif" alt="Brand Salon"></p>
+      <p><img src="assets/logo.gif" width="330" height="97" alt="Brand Salon"></p>
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li class="nav-img"><img src="assets/scissors-closed.png" alt=""></li>
+          <li class="nav-img"><img src="assets/scissors-closed.png" width="146" height="49" alt=""></li>
           <li><a href="#" class="active">Services</a></li>
-          <li class="nav-img"><img src="assets/scissors-closed.png" alt=""></li>
+          <li class="nav-img"><img src="assets/scissors-closed.png" width="146" height="49" alt=""></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
     <main id="main-content">
-      <h1>Our Services</h1>
-      <p>At Brand Salon, we believe your hair should reflect your identity. Our stylists bring an eye for detail and a personal approach to each service. Whether you want to explore a new look or refine your current style, we help you express yourself with confidence.</p>
-      <h2>Personalized Consultations</h2>
-      <p>We begin each visit with a conversation about your hair, your daily routine, and your personal style. Your stylist will listen to your ideas and suggest a look that meets your needs.</p>
-      <h2>Professional Coloring</h2>
-      <p>Hair color offers a creative way to express your personal style and add depth to your look. Our stylists help you select a shade that reflects your taste and apply it with precision.</p>
-      <h2>Gentle Shampooing</h2>
-      <p>Enjoy a relaxing shampoo with gentle products selected to suit your hair and scalp. We focus on careful cleansing and nourishment to leave your hair feeling fresh, soft, and ready for styling.</p>
+      <section>
+        <h1>Our Services</h1>
+        <p>At Brand Salon, we believe your hair should reflect your identity. Our stylists bring an eye for detail and a personal approach to each service. Whether you want to explore a new look or refine your current style, we help you express yourself with confidence.</p>
+      </section>
+      <section>
+        <h2>Personalized Consultations</h2>
+        <img src="assets/stylist-male.jpg" width="350" height="234" alt="Stylist consulting with a client about her hair">
+        <p>We begin each visit with a conversation about your hair, your daily routine, and your personal style. Your stylist will listen to your ideas and suggest a look that meets your needs.</p>
+      </section>
+      <section>
+        <h2>Professional Coloring</h2>
+        <img src="assets/color.jpg" width="350" height="234" alt="Stylist applying color to a client's hair">
+        <p>Hair color offers a creative way to express your personal style and add depth to your look. Our stylists help you select a shade that reflects your taste and apply it with precision.</p>
+      </section>
+      <section>
+        <h2>Gentle Shampooing</h2>
+        <img src="assets/shampoo.jpg" width="350" height="233" alt="Stylist gently shampooing a client's hair">
+        <p>Enjoy a relaxing shampoo with gentle products selected to suit your hair and scalp. We focus on careful cleansing and nourishment to leave your hair feeling fresh, soft, and ready for styling.</p>
+      </section>
+
+      <div>
+        <table>
+          <caption>What We Offer</caption>
+          <thead>
+            <tr>
+              <th scope="col" id="service">Service</th>
+              <th id="price" colspan="2">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" id="consultations" headers="service">Consultations</th>
+              <td colspan="2" headers="consultations price">Complimentary</td>
+            </tr>
+            <tr>
+              <th rowspan="2" id="haircut" headers="service">Haircut</th>
+              <th scope="row" id="haircut-mens" headers="haircut price">Men's</th>
+              <td headers="haircut haircut-mens price">$30</td>
+            </tr>
+            <tr>
+              <th scope="row" id="haircut-womens" headers="haircut price">Women's</th>
+              <td headers="haircut haircut-womens price">$50</td>
+            </tr>
+            <tr>
+              <th rowspan="2" id="coloring" headers="service">Professional Coloring</th>
+              <th scope="row" id="coloring-mens" headers="coloring price">Men's</th>
+              <td headers="coloring coloring-mens price">$65</td>
+            </tr>
+            <tr>
+              <th scope="row" id="coloring-womens" headers="coloring price">Women's</th>
+              <td headers="coloring coloring-womens price">$85</td>
+            </tr>
+            <tr>
+              <th rowspan="2" id="shampoo" headers="service">Shampoo and Styling</th>
+              <th scope="row" id="shampoo-mens" headers="shampoo price">Men's</th>
+              <td headers="shampoo shampoo-mens price">$25</td>
+            </tr>
+            <tr>
+              <th scope="row" id="shampoo-womens" headers="shampoo price">Women's</th>
+              <td headers="shampoo shampoo-womens price">$40</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
     </main>
     <footer>
-      <p><small>All content &copy; 2026 Brand Salon</small></p>
+      <p><small>&copy; 2026 Brand Salon. All rights reserved.</small></p>
     </footer>
   </body>
 
